@@ -24,7 +24,8 @@ The logic is split into two simple state machines: one for reading input (waitin
 
 ## Status
 
-This repo has an unfinished version of the code, and it doesn't compile yet. Known issues:
+This repo has an unfinished version of the code, and it doesn't compile. The actual project code is fully working.
+Issues with this version:
 
 - There are two `main()` functions that still need to be merged into one.
 - The display/LED task is written but not started with `xTaskCreate`.
@@ -33,4 +34,4 @@ This repo has an unfinished version of the code, and it doesn't compile yet. Kno
 ## Authors
 
 - Arda Önal
-- [friend's name]
+- Iivari Oikarinen
